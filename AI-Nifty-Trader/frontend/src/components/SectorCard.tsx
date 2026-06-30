@@ -1,0 +1,1 @@
+# SectorCard.tsx
